@@ -35,4 +35,13 @@ return [
         ],
     ],
 
+    'odonto3d' => [
+        'api_key'          => env('ODONTO3D_API_KEY'),
+        'webhook_secret'   => env('ODONTO3D_WEBHOOK_SECRET'),
+        'patient_salt'     => env('ODONTO3D_PATIENT_SALT'),
+        'base_url'         => env('ODONTO3D_BASE_URL', 'https://app.odonto3d.cl/api/partners/dimage/v1'),
+        // Activar solo cuando Odonto3D confirme que el campo está habilitado en producción
+        'send_center_id'   => env('ODONTO3D_SEND_CENTER_ID', false),
+    ],
+
 ];
